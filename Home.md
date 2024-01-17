@@ -5,7 +5,7 @@
 ## LOVELYFactory.sol
 Code [LOVELYFactory.sol file.](https://github.com/Lovely-Swap/Lovely-Swap-Solidity-Contracts/blob/main/LOVELYFactory.sol)
 
-Methods and functionality explanation.
+[Methods and Functionality.](https://github.com/Lovely-Swap/Lovely-Swap-Solidity-Contracts/wiki/LOVELYFactory.sol).
 
 TBD
 
