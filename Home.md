@@ -1,4 +1,4 @@
-# Welcome to the Lovely-Swap-Solidity-Contracts wiki!
+# Welcome to the Lovely Swap Solidity Contracts wiki!
 
 **WORK IN PROGRESS!**
 
